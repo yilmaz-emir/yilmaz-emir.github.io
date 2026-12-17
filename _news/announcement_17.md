@@ -1,5 +1,5 @@
 ---
-layout: post
+laysssout: post
 title: "Researcher Profile Featured on AIST ZEM Consortium Website"
 date: 2026-10-23 00:20:00+0900
 inline: false
