@@ -471,6 +471,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_17/";
+            },},{id: "news-two-new-papers-accepted-in-q1-journals",
+          title: 'Two New Papers Accepted in Q1 Journals! 🎉🎉',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_18/";
             },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
