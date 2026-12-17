@@ -476,6 +476,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_18/";
+            },},{id: "news-poster-presentation-at-the-36th-internal-combustion-engine-symposium",
+          title: 'Poster Presentation at the 36th Internal Combustion Engine Symposium',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_19/";
             },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
